@@ -1,0 +1,1 @@
+Här finns både användarinstruktioner och installationsanvisningar. Detta är i all hast uppsatt så det kommer mer på sikt. Jag ska också lägga upp en sida för förbättringsförslag och vad jag kommer jobba med framöver. 
