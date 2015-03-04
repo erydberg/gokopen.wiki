@@ -1,1 +1,12 @@
-Welcome to the gokopen wiki!
+
+Lösningen är byggd till en scouttävling i Göteborgsområdet, gökopen. Därav namnet GökAppen. En del åtgärder är gjorda för att man ska kunna använda den till andra tävlingar. Det kan förstås finnas andra saker att fixa för att passa alla. 
+
+Här finns både användarinstruktioner och installationsanvisningar. Detta är i all hast uppsatt så det kommer mer på sikt. Jag ska också lägga upp en sida för förbättringsförslag och vad jag kommer jobba med framöver.
+
+## Övergripande beskrivning
+"Appen" kan användas i smartphones, surfplattor och datorer via en webbläsare. Det går att lägga upp flera parallella klasser under en tävling, till exempel spårare, upptäckare, äventyrare, utmanare. 
+Det går att lägga upp många kontroller. För varje kontroll sätts en minimipoäng och en max-poäng samt min och max för stilpoäng. (Jag vet inte om stilpoäng är special för gökopen men om ni inte använder stilpoäng så sätt 0 som maxpoäng så fungerar allt i alla fall.)
+Det går att lägga upp alla patruller som ska delta och koppla dem till rätt klasser. Det finns också fält för kontaktperson och mobilnummer för patrullen.
+Det finns ett användarkonto per kontroll som får skapa, redigera och ta bort poäng för patrullerna för just den kontrollen. Detta matchas ihop enligt installationsanvisningarna. 
+En kontrollant rapporterar poäng per patrull. Patrullerna som ännu inte fått poäng visas i en lista och när listan är tom har alla patruller passerat.
+Resultatlistor uppdateras hela tiden per klass och det syns också hur många kontroller varje patrull varit på. 
