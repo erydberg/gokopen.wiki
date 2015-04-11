@@ -1,9 +1,15 @@
 Lösningen är byggd till en scouttävling i Göteborgsområdet, gökopen. Därav namnet GökAppen. En del åtgärder är gjorda för att man ska kunna använda den till andra tävlingar.
 
 ## Administrera ”gökappen” 
-Logga in mot gökappen via http://servernamn:8080/gokopen med ett adminkonto
+Se installationsanvisningar hur du gör för att få en annan url till gökappen, till exempel /hajkdm eller ett annan scouttävling.
+
+Logga in mot gökappen via http://servernamn:8080/gokopen med ett adminkonto (det finns ett inbyggt megaadmin-konto)
 Gå in på länken Administration
 Lägg upp de klasser, äventyrare etc (helt konfigurerbart) som ska vara med. Kan räcka med en. Detta göra under ”Visa klasser”
+
+## Lägga till användare
+Under administration - användare kan du lägga till två typer av användare, kontrollanter och administratörer. En kontrollant kan registrera poäng på en kontroll och se listor och annat under tävlingens gång.
+En administratör kan hantera alla inställningar och också registrera poäng för patruller på alla kontroller. I dagens version anges kontotyperna med ROLE_USER OCH ROLE_ADMIN. Inom kort blir det ett enklare sätt att välja användartyp.
 
 ## Lägga upp kontroller
 Lägg upp kontroller under Visa kontroller. (Har för mig att det är bra att lägga upp dem i den ordning som de sedan är på spåret.) Här kan man sätta namn på kontrollen, minsta antal poäng man kan få, max antal poäng och samma på stilpoäng. Man kan skriva in ansvarig för kontrollen och ev telefonnummer.
