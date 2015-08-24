@@ -5,13 +5,17 @@ Koppling mellan tomcat och mySql: direktkoppling från Gök-applikationen i file
 jdbc.driverClassName= com.mysql.jdbc.Driver
 jdbc.dialect=org.hibernate.dialect.MySQLDialect
 jdbc.databaseurl=jdbc:mysql://localhost:3306/gokopen
-jdbc.username=root
-jdbc.password=qwerty1
+jdbc.username=gokopen
+jdbc.password=gokopen
 
 Applikationen har, vad jag vet, också körts på en raspberry pi samt i amazons molntjänst. Hör gärna av dig om du kört i en annan miljö.
 
 ## SQL för att initiera databasen:
-CREATE DATABASE `gokopen` /*!40100 DEFAULT CHARACTER SET utf8 */
+CREATE DATABASE gokopen CHARACTER SET utf8 COLLATE utf8_swedish_ci;
+Lägg till användare som har behörighet till databasen med:
+GRANT ALL PRIVILEGES ON gokopen.* To ‘gokopen’@’localhost’ IDENTIFIED BY ‘gokopen’;
+FLUSH PRIVILEGES;
+
 Tabellerna skapar applikationen själv första gången den startar på servern så det behöver inte göras manuellt.
 
 ## Min egen uppsättning
