@@ -29,7 +29,13 @@ Det gör du enklast genom att surfa in till tomcats webbaserade admingränssnitt
 Där kan du ladda upp war-filen (efter du eventuellt ändrat kopplingarna till databasen, se ovan) via file upload på war-file to deploy.
 
 ## Användarnamn och lösenord för webbåtkomsten
-Du hanterar behörigheten inne i applikationen. Vid installationen finns ett konto, megaadmin, som har adminbehörighet. Logga in med det kontot så kan du sedan lägga till fler användare under menyn administration - användare.
+Du hanterar behörigheten inne i applikationen. Vid installationen finns inget konto utan du behöver lägga till ditt första administrativa konto direkt i databasen. Kör följande sql-kommando när du har loggat in mot databasen gokopen:
+
+insert into users (enabled,password,role,username) VALUES (1,"losenord","ROLE_ADMIN","Adminnamn");
+
+(och byt ut användarnamn och lösenord till det du vill ha)
+
+ Logga in med det kontot så kan du sedan lägga till fler användare under menyn administration - användare.
 
 ## Konfigurera
 Se konfigurationssidan.
