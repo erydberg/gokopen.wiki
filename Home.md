@@ -10,3 +10,8 @@ Det går att lägga upp alla patruller som ska delta och koppla dem till rätt k
 Det finns ett användarkonto per kontroll som får skapa, redigera och ta bort poäng för patrullerna för just den kontrollen. Detta matchas ihop enligt installationsanvisningarna. 
 En kontrollant rapporterar poäng per patrull. Patrullerna som ännu inte fått poäng visas i en lista och när listan är tom har alla patruller passerat.
 Resultatlistor uppdateras hela tiden per klass och det syns också hur många kontroller varje patrull varit på. 
+
+### Tävlingsadministration
+Under den pågående tävlingen kan start- och målfunktionen ha koll på hur det går i spåret genom en specialsida som listar alla patruller, hur många kontrollen patrullerna varit på etc. 
+En patrull har också olika lägen, den kan vara anmäld, ute och går på tävlingen, kommit i mål eller vara avanmäld. 
+Detta sköts enkelt med "tryckningar" på start- och måladministrationssidan.
