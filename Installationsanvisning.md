@@ -12,6 +12,7 @@ Applikationen har, vad jag vet, också körts på en raspberry pi samt i amazons
 
 ## SQL för att initiera databasen:
 CREATE DATABASE gokopen CHARACTER SET utf8 COLLATE utf8_swedish_ci;
+
 Lägg till användare som har behörighet till databasen med:
 GRANT ALL PRIVILEGES ON gokopen.* To ‘gokopen’@’localhost’ IDENTIFIED BY ‘gokopen’;
 FLUSH PRIVILEGES;
