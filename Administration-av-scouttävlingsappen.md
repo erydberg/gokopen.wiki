@@ -1,5 +1,13 @@
 Lösningen är byggd till en scouttävling i Göteborgsområdet, gökopen. Därav namnet GökAppen. En del åtgärder är gjorda för att man ska kunna använda den till andra tävlingar.
 
+## Konfigurera "gökappen"
+Under menyn administration - konfiguration så kan du ställa in saker som:
+* Tävlingens namn (visas på ett antal olika ställen)
+* telefonnummer till start/mål (visas för kontrollanterna)
+* konfigurera om det går att se resultatlistor utan att logga in
+* Slå på publik registrering av patruller så vem som helst kan anmäla en patrull till tävlingen
+* diverse konfiguration av texter som syns i samband med registrering av en patrull
+
 ## Administrera ”gökappen” 
 Se installationsanvisningar hur du gör för att få en annan url till gökappen, till exempel /hajkdm eller ett annan scouttävling.
 
