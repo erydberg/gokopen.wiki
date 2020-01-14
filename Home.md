@@ -8,7 +8,7 @@ Här finns både användarinstruktioner och installationsanvisningar. Detta är 
 
 Det går att aktivera en publik anmälningssida som är tillgänglig fram till ett visst datum eller när en max-anmälda-patrullergräns som ni lägger in. Då kan kårerna anmäla sina patruller direkt på webben.
 
-Det går att lägga upp flera parallella klasser under en tävling, till exempel spårare, upptäckare, äventyrare, utmanare. 
+Det går att lägga upp flera parallella klasser/grenar under en tävling, till exempel spårare, upptäckare, äventyrare, utmanare. 
 
 Det går att lägga upp många kontroller. För varje kontroll sätts en minimipoäng och en max-poäng samt min och max för stilpoäng. (Jag vet inte om stilpoäng är special för gökopen men om ni inte använder stilpoäng så sätt 0 som maxpoäng så fungerar allt i alla fall.)
 
@@ -26,6 +26,8 @@ En övergipande "start-mål-dashboard" finns också för att enklare administrer
 En del tävlingar brukar ha start på alla kontroller samtidigt. Under administration finns det funktioner där alla patruller fördelas ut på alla kontroller som startplats. 
 
 Det går att skriva ut startkort för alla patruller där patrullnamn, klass och kår står utskrivet tillsammans med vilken startkontroll patrullen har (om den funktionen är använd). På startkortet ritas en tabell upp med alla kontroller och poäng-kolumner.
+
+Det går att exportera ut två typer av resultatfiler, en sammanfattning med placering, patrullnamn, kår och summering av alla poäng samt en export med poängen för varje kontroll redovisad samt summering.
 
 ### Tävlingsadministration
 Under den pågående tävlingen kan start- och målfunktionen ha koll på hur det går i spåret genom en specialsida som listar alla patruller, hur många kontrollen patrullerna varit på etc. 
