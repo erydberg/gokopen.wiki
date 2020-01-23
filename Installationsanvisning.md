@@ -1,7 +1,7 @@
 Teknisk dokumentation ”GökAppen”
 
 ## Även för docker
-Nu finns "gokopen-appen" packad för docker så du slipper en massa krångel med installationer. Kolla gokopen-docker för mer info.
+Nu finns "gokopen-appen" packad för docker så du slipper en massa krångel med installationer. Kolla [gokopen-docker](https://github.com/erydberg/gokopen-docker) för mer info.
 
 ## Teknisk miljö
 Testad runtime: Tomcat 7 och 9 (java 7 och java 8), mySql 5.5 och 5.7
