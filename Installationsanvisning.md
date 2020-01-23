@@ -1,9 +1,10 @@
 Teknisk dokumentation ”GökAppen”
 
-## Även för docker
-Nu finns "gokopen-appen" packad för docker så du slipper en massa krångel med installationer. Kolla [gokopen-docker](https://github.com/erydberg/gokopen-docker) för mer info.
+## Installation - bäst med docker
+Nu finns "gokopen-appen" packad för docker så du slipper en massa krångel med installationer. Detta är absolut det enklaste sättet att installera "gokappen". Kolla [gokopen-docker](https://github.com/erydberg/gokopen-docker) för mer info.
 
-## Teknisk miljö
+## Teknisk miljö - lite äldre dokumentation
+Nedan är lite äldre dokumentation ifall du vill installera mer traditionellt. Du behöver dock justera lite parametrar i projektet eftersom det nu förutsätts att det är docker som körs.
 Testad runtime: Tomcat 7 och 9 (java 7 och java 8), mySql 5.5 och 5.7
 Koppling mellan tomcat och mySql: direktkoppling från Gök-applikationen i filen webcontent/web-inf/jdbc.properties. Kan redigeras genom att gå in med zip-manager eller winzip i installationsfilen och redigera detta textdokument. Följnade är satt nu:
 jdbc.driverClassName= com.mysql.jdbc.Driver
